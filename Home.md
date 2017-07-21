@@ -1,0 +1,1 @@
+Trechos de códigos PL/SQL úteis para o dia-a-dia.
